@@ -2,3 +2,16 @@
 __pycache__/
 .DS_Store
 secrets.toml
+# Archivos de entorno y secretos del Backend
+.env.local
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de Streamlit/Configuración de Secrets
+.streamlit/
+
+# Archivos de Node.js (Frontend)
+/frontend-app/node_modules
+/frontend-app/.next
